@@ -277,3 +277,57 @@ body.modal-open{overflow:hidden}.enquiry-row input.needs-value{border-color:#ff6
 @media(prefers-reduced-motion:reduce){
  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}
 }
+
+/* Brochure navigation and enlarged catalogue showcase */
+.nav-dropdown{position:relative;display:flex;align-items:center}
+.nav-dropdown-toggle{border:0;background:transparent;color:#f8eaf0;padding:12px 0;font:inherit;font-weight:600;cursor:pointer;transition:color .2s}
+.nav-dropdown-toggle:hover,.nav-dropdown.dropdown-open .nav-dropdown-toggle{color:#ff7bb3}
+.nav-dropdown-toggle span{color:#ff8cba;margin-left:4px}
+.nav-dropdown-menu{display:none;position:absolute;top:calc(100% + 14px);left:50%;transform:translateX(-50%);width:235px;padding:9px;background:rgba(18,7,15,.98);border:1px solid #d85c91;border-radius:13px;box-shadow:0 16px 38px #000b,0 0 22px #ed438a30;z-index:40}
+.nav-dropdown.dropdown-open .nav-dropdown-menu{display:block;animation:dropdown-in .18s ease-out}
+.nav-dropdown-menu a{display:flex;flex-direction:column;gap:3px;padding:11px 12px;border-radius:8px;color:#fff0f6;font-size:13px;font-weight:700;transition:background .2s,color .2s}
+.nav-dropdown-menu a:hover{background:#4a1731;color:#ffb6d1}
+.nav-dropdown-menu small{font-size:9px;font-weight:500;color:#c99eaf}
+@keyframes dropdown-in{from{opacity:0;transform:translate(-50%,-5px)}to{opacity:1;transform:translate(-50%,0)}}
+.brochure-section{padding-top:88px;padding-bottom:96px}
+.brochure-section>.section-title h2{font-size:clamp(43px,4.8vw,60px)}
+.brochure-section>.section-subtitle{font-size:15px;max-width:850px;margin:14px auto 38px;line-height:1.9}
+.brochure-grid{max-width:1380px;gap:25px;margin-top:42px}
+.brochure-card{min-height:390px;grid-template-columns:.82fr 1.18fr}
+.brochure-visual{min-height:360px;margin:16px}
+.brochure-details{padding:25px 24px 22px 8px}
+.brand-label{font-size:10px}
+.edition{font-size:10px;padding:7px 10px}
+.brochure-details h3{font-size:26px;margin:17px 0 9px}
+.brochure-details>p{font-size:12px;line-height:1.8;margin-bottom:18px}
+.button-pink.small{font-size:11px;padding:12px 16px}
+.download-action{font-size:11px}
+.product-enquiry{margin-top:19px;padding-top:14px}
+.product-enquiry label{font-size:11px}
+.enquiry-row input{font-size:11px;padding:11px}
+.enquire-button{font-size:11px;padding:0 13px}
+.brochure-note{font-size:11px;line-height:1.8}
+@media(max-width:1000px){.nav-dropdown-menu{left:auto;right:0;transform:none}.nav-dropdown.dropdown-open .nav-dropdown-menu{animation:none}}
+@media(max-width:720px){
+  .navigation .nav-dropdown{display:block;width:100%}
+  .nav-dropdown-toggle{width:100%;text-align:left;padding:11px 12px;font-size:13px}
+  .nav-dropdown-menu{position:static;transform:none;width:100%;margin:2px 0 8px;box-shadow:none;border-radius:9px;background:#170a13}
+  .nav-dropdown.dropdown-open .nav-dropdown-menu{animation:none}
+  .brochure-section{padding:58px 14px 64px}
+  .brochure-section>.section-title h2{font-size:38px}
+  .brochure-section>.section-subtitle{font-size:12px;margin:12px auto 26px}
+  .brochure-grid{gap:17px;margin-top:25px}
+  .brochure-card{min-height:320px;grid-template-columns:.76fr 1.24fr}
+  .brochure-visual{min-height:290px;margin:10px}
+  .brochure-details{padding:16px 13px 14px 3px}
+  .brand-label{font-size:8px}
+  .edition{font-size:8px;padding:5px 7px}
+  .brochure-details h3{font-size:21px;margin:12px 0 7px}
+  .brochure-details>p{font-size:10px;line-height:1.7;margin-bottom:12px}
+  .button-pink.small{font-size:9px;padding:10px 11px}
+  .download-action{font-size:9px}
+  .product-enquiry label{font-size:9px}
+  .enquiry-row input{font-size:9px;padding:9px}
+  .enquire-button{font-size:9px;padding:0 9px}
+}
+@media(max-width:390px){.brochure-card{grid-template-columns:1fr}.brochure-visual{min-height:215px}.brochure-details{padding:12px 14px 15px}}

@@ -44,7 +44,15 @@
     <nav class="navigation" aria-label="Main navigation">
       <a class="nav-active" href="#home">Home</a>
       <a href="#brands">Our Brands <span>⌄</span></a>
-      <a href="#brochures">Brochures <span>⌄</span></a>
+      <div class="nav-dropdown">
+        <button class="nav-dropdown-toggle" type="button" aria-expanded="false" aria-controls="brochure-nav-menu">Brochures <span>⌄</span></button>
+        <div class="nav-dropdown-menu" id="brochure-nav-menu">
+          <a href="assets/avon-december-2026.pdf" download="Avon-December-2026.pdf">Avon <small>December 2026 PDF</small></a>
+          <a href="assets/justine-december-2026.pdf" download="Justine-December-2026.pdf">Justine <small>December 2026 PDF</small></a>
+          <a href="https://online.fliphtml5.com/wcxbi/rthp/" target="_blank" rel="noopener">SH'ZEN <small>December special brochure</small></a>
+          <a href="https://streaming.avroyshlain.co.za/campaigns/nov-26/stat.php?aid=1402&d=1" target="_blank" rel="noopener">Avroy Shlain <small>Latest brochure download</small></a>
+        </div>
+      </div>
       <a href="#about">About</a>
       <a href="#contact">Contact</a>
       <a class="nav-whatsapp" href="https://wa.me/27730546775?text=Hi%20Riekie!%20I%27d%20like%20to%20place%20an%20order." target="_blank" rel="noopener">◉ <span>Order on WhatsApp</span></a>
@@ -97,29 +105,6 @@
       <div class="benefit"><span class="benefit-icon">❀</span><span>Skincare Solutions</span></div>
       <i></i>
       <div class="benefit"><span class="benefit-icon">♧</span><span>Perfect for Gifting</span></div>
-    </section>
-
-    <section class="collections" id="collections">
-      <div class="section-title dark-title"><i></i><h2>Shop Our Beauty Collections</h2><i></i></div>
-      <p class="section-subtitle">A little something for every mood, moment and beauty routine.</p>
-      <div class="collection-grid">
-        <a href="#brochures" class="collection-card">
-          <img src="assets/skincare.svg" alt="Illustrated skincare bottles">
-          <span>Skincare <b>›</b></span>
-        </a>
-        <a href="#brochures" class="collection-card">
-          <img src="assets/makeup.svg" alt="Illustrated lipstick and makeup brush">
-          <span>Makeup <b>›</b></span>
-        </a>
-        <a href="#brochures" class="collection-card">
-          <img src="assets/perfume.svg" alt="Illustrated pink perfume bottle">
-          <span>Perfumes <b>›</b></span>
-        </a>
-        <a href="#brochures" class="collection-card">
-          <img src="assets/essentials.svg" alt="Illustrated beauty essentials">
-          <span>Beauty Essentials <b>›</b></span>
-        </a>
-      </div>
     </section>
 
     <section class="brochure-section" id="brochures">
@@ -289,6 +274,7 @@
       </form>
     </div>
   </div>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>\n  <script src="script.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>

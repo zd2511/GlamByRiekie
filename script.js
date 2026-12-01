@@ -3,6 +3,8 @@
   const WHATSAPP_NUMBER = "27730546775";
   const menuButton = document.querySelector(".menu-button");
   const navigation = document.querySelector(".navigation");
+  const brochureDropdown = document.querySelector(".nav-dropdown");
+  const brochureDropdownToggle = document.querySelector(".nav-dropdown-toggle");
   const modal = document.getElementById("brochure-modal");
   const viewerTitle = document.getElementById("viewer-title");
   const viewerExternal = document.getElementById("viewer-external");
@@ -23,8 +25,21 @@
     menuButton.setAttribute("aria-expanded", String(isOpen));
     menuButton.textContent = isOpen ? "×" : "☰";
   });
+  brochureDropdownToggle?.addEventListener("click", event => {
+    event.stopPropagation();
+    const isOpen = brochureDropdown.classList.toggle("dropdown-open");
+    brochureDropdownToggle.setAttribute("aria-expanded", String(isOpen));
+  });
+  document.addEventListener("click", event => {
+    if (brochureDropdown && !brochureDropdown.contains(event.target)) {
+      brochureDropdown.classList.remove("dropdown-open");
+      brochureDropdownToggle?.setAttribute("aria-expanded", "false");
+    }
+  });
   navigation?.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
     navigation.classList.remove("open");
+    brochureDropdown?.classList.remove("dropdown-open");
+    brochureDropdownToggle?.setAttribute("aria-expanded", "false");
     menuButton?.setAttribute("aria-expanded", "false");
     if (menuButton) menuButton.textContent = "☰";
   }));
@@ -146,7 +161,7 @@
     if (message) window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`, "_blank", "noopener,noreferrer");
   });
 
-  const revealItems = document.querySelectorAll(".hero-content,.hero-art,.brochure-card,.about-copy,.about-visual,.collection-card,.benefit,.section-title");
+  const revealItems = document.querySelectorAll(".hero-content,.hero-art,.brochure-card,.about-copy,.about-visual,.benefit,.section-title");
   if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
     const observer = new IntersectionObserver(entries => entries.forEach(entry => {
       if (entry.isIntersecting) { entry.target.classList.add("in-view"); observer.unobserve(entry.target); }
