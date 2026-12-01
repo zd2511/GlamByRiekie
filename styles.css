@@ -183,3 +183,28 @@ button,a{-webkit-tap-highlight-color:transparent}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
 
 body.modal-open{overflow:hidden}.enquiry-row input.needs-value{border-color:#ff6d9f;box-shadow:0 0 0 3px #ff5d9c22}.viewer-loading[hidden]{display:none!important}
+
+
+/* Seamless hero artwork: the image dissolves into the section background. */
+.hero-image-frame{border:0!important;border-radius:0!important;padding:0!important;background:transparent!important;box-shadow:none!important;overflow:visible;isolation:auto}
+.hero-image-frame:before,.hero-image-frame:after{display:none!important}
+.hero-image-frame img{border:0!important;border-radius:0!important;box-shadow:none!important;object-fit:contain;filter:drop-shadow(0 18px 28px #0005);-webkit-mask-image:radial-gradient(ellipse 72% 72% at 50% 50%,#000 48%,#000d 66%,transparent 100%);mask-image:radial-gradient(ellipse 72% 72% at 50% 50%,#000 48%,#000d 66%,transparent 100%);transition:transform .7s cubic-bezier(.2,.8,.2,1),opacity 1.2s ease;animation:heroImageFade 1.35s ease both}
+.hero-image-glow{opacity:.18;filter:blur(95px)}
+@keyframes heroImageFade{from{opacity:0}to{opacity:1}}
+.hero-art:hover .hero-image-frame img{transform:scale(1.018)}
+.brochure-visual{padding:0}
+.brochure-cover-image{display:block;width:100%;height:100%;min-height:292px;position:absolute;inset:0;object-fit:cover;object-position:top center;border-radius:11px}
+.viewer-window{border:0}
+.viewer-whatsapp{position:absolute;z-index:8;right:18px;bottom:52px;width:min(330px,calc(100% - 36px));padding:14px;border:1px solid #f58db7;border-radius:15px;background:#180b14f2;box-shadow:0 12px 38px #0009;backdrop-filter:blur(12px);display:grid;gap:8px}
+.viewer-whatsapp label{font-size:11px;font-weight:700;color:#ffe5ef;line-height:1.4}
+.viewer-whatsapp textarea{width:100%;resize:vertical;min-height:58px;max-height:130px;border:1px solid #87506a;border-radius:8px;background:#fff;color:#24121b;padding:9px;font:12px/1.45 'DM Sans',sans-serif;outline:none}
+.viewer-whatsapp textarea:focus{border-color:#ff8eb9;box-shadow:0 0 0 3px #ff8eb922}
+.viewer-whatsapp button{border:0;border-radius:30px;padding:10px 13px;background:linear-gradient(110deg,#ff9fc4,#ec3a89);color:#250d19;font-size:11px;font-weight:800;cursor:pointer}
+.viewer-whatsapp button:hover{filter:brightness(1.08)}
+@media(max-width:720px){
+ .brochure-cover-image{min-height:265px}
+ .viewer-whatsapp{right:10px;bottom:45px;width:min(285px,calc(100% - 20px));padding:10px}
+ .viewer-whatsapp label{font-size:10px}
+ .viewer-whatsapp textarea{min-height:48px;font-size:11px}
+ .hero-image-frame img{-webkit-mask-image:radial-gradient(ellipse 78% 74% at 50% 50%,#000 45%,#000c 65%,transparent 100%);mask-image:radial-gradient(ellipse 78% 74% at 50% 50%,#000 45%,#000c 65%,transparent 100%)}
+}

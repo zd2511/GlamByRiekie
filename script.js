@@ -1,7 +1,7 @@
 (() => {
   "use strict";
 
-  const WHATSAPP_NUMBER = "27730545775";
+  const WHATSAPP_NUMBER = "27730546775";
   const menuButton = document.querySelector(".menu-button");
   const navigation = document.querySelector(".navigation");
   const modal = document.getElementById("brochure-modal");
@@ -89,6 +89,16 @@
     input.addEventListener("keydown", event => {
       if (event.key === "Enter") input.closest(".enquiry-row").querySelector("button").click();
     });
+  });
+
+  // Free-form enquiry from the enlarged brochure viewer.
+  const viewerWhatsAppForm = document.getElementById("viewer-whatsapp-form");
+  viewerWhatsAppForm?.addEventListener("submit", event => {
+    event.preventDefault();
+    const message = document.getElementById("viewer-message").value.trim();
+    if (!message) return;
+    const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+    window.open(url, "_blank", "noopener,noreferrer");
   });
 
   // Subtle reveal on scroll. Content remains visible when reduced motion is preferred.
