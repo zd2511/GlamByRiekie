@@ -70,8 +70,8 @@
           <div class="hero-image-glow"></div>
           <img src="assets/glam-hero-image.jpg" alt="Glam by Riekie — pink roses, perfume, lipstick and the Glam by Riekie logo">
         </div>
-        <div class="hero-float float-top">✧ A little luxury</div>
-        <div class="hero-float float-bottom">♥ Feel amazing</div>
+        <div class="hero-float float-top">A little luxury</div>
+        <div class="hero-float float-bottom">Feel amazing</div>
       </div>
       <a class="hero-scroll" href="#brands">SCROLL TO DISCOVER <span>↓</span></a>
     </section>
@@ -264,10 +264,24 @@
 
   <div class="viewer-modal" id="brochure-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="viewer-title">
     <div class="viewer-window">
-      <div class="viewer-header"><h2 id="viewer-title">Brochure Viewer</h2><div><a id="viewer-external" href="#" target="_blank" rel="noopener">Open in new tab ↗</a><button class="viewer-close" aria-label="Close brochure viewer">×</button></div></div>
-      <div class="viewer-loading">Loading the official brochure viewer…</div>
-      <iframe id="brochure-frame" title="Official brochure page viewer" src="about:blank" loading="lazy" allowfullscreen></iframe>
-      <div class="viewer-footer">Use the PDF page controls to browse the brochure. You can also open it in a new tab.</div>
+      <div class="viewer-header">
+        <h2 id="viewer-title">Brochure Viewer</h2>
+        <div><a id="viewer-external" href="#" target="_blank" rel="noopener">Open PDF ↗</a><button class="viewer-close" aria-label="Close brochure viewer">×</button></div>
+      </div>
+      <div class="flipbook-stage" id="flipbook-stage">
+        <button class="page-arrow previous-page" id="previous-page" type="button" aria-label="Previous pages">‹</button>
+        <div class="page-spread" id="page-spread">
+          <div class="page-slot"><canvas id="page-left"></canvas></div>
+          <div class="page-slot"><canvas id="page-right"></canvas></div>
+        </div>
+        <button class="page-arrow next-page" id="next-page" type="button" aria-label="Next pages">›</button>
+        <div class="flipbook-loading" id="flipbook-loading">Opening brochure…</div>
+      </div>
+      <div class="viewer-footer">
+        <span id="page-counter">Page 1–2</span>
+        <div class="page-controls"><button type="button" id="previous-page-bottom">Previous</button><button type="button" id="next-page-bottom">Next</button></div>
+        <span class="flip-hint">Swipe or use arrows to turn pages</span>
+      </div>
       <form class="viewer-whatsapp" id="viewer-whatsapp-form">
         <label for="viewer-message">Ask Riekie about anything in this brochure</label>
         <textarea id="viewer-message" rows="2" placeholder="Type your message here..." required></textarea>
@@ -275,6 +289,6 @@
       </form>
     </div>
   </div>
-  <script src="script.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>\n  <script src="script.js"></script>
 </body>
 </html>
