@@ -6,13 +6,69 @@
 .avon-brochure{max-width:1180px;margin:0 auto;padding:18px 4% 48px;scroll-margin-top:20px}.avon-intro{max-width:720px;margin:0 auto 18px;text-align:center;color:#f8dce8;line-height:1.7}.brochure-actions{display:flex;justify-content:center;align-items:center;gap:22px;flex-wrap:wrap;margin:18px 0 24px}.brochure-download{color:#ffc0d8;text-decoration:none;border-bottom:1px solid #e879a7;padding:10px 4px;font-weight:600}.brochure-download:hover{color:#fff}.brochure-viewer{width:100%;height:min(1050px,85vh);min-height:560px;border:2px solid #e879a7;border-radius:18px;overflow:hidden;background:#1b1017;box-shadow:0 0 24px #f2358640}.brochure-viewer iframe{display:block;width:100%;height:100%;border:0;background:#fff}.brochure-note{text-align:center;color:#d9b9c7;font-size:13px;margin:12px 0 0}
 @media(max-width:650px){.avon-brochure{padding:12px 14px 32px}.avon-intro{font-size:14px}.brochure-viewer{height:72vh;min-height:480px;border-radius:12px}.brochure-actions{gap:12px}.brochure-actions .pink-button{font-size:13px;padding:11px 18px}}
 
-/* Brand logo integration */
-.brand-mark{width:235px;min-width:190px;height:106px;border:0;border-radius:0;background:none;transform:none;padding:0;display:flex;justify-content:center;}
-.brand-mark img{display:block;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 2px 8px #f52b8755)}
-.hero-copy{width:52%;padding:34px 2% 38px 6%;}
-.hero-brand-logo{display:block;width:min(100%,610px);max-height:360px;object-fit:contain;margin:0 auto 4px;filter:drop-shadow(0 5px 18px #f32b8650)}
-.hero .tagline{font-size:35px;margin:0 0 20px;color:#fff;text-shadow:0 2px 12px #000}
-.footer-logo{display:flex;width:175px;height:92px;align-items:center;justify-content:center;flex:0 0 auto;}
-.footer-logo img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 2px 7px #f52b8755)}
-@media(max-width:900px){.brand-mark{width:185px;min-width:160px;height:88px}.hero-copy{width:57%;padding-left:3%}.hero-brand-logo{max-height:300px}.footer-logo{width:145px;height:78px}}
-@media(max-width:650px){.brand-mark{width:158px;min-width:145px;height:72px}.hero{min-height:535px;align-items:flex-start}.hero-copy{width:100%;padding:32px 14px 28px}.hero-brand-logo{width:min(100%,480px);max-height:300px}.hero .tagline{font-size:32px;margin:0 0 16px}.footer-logo{width:175px;height:92px}}
+/* Brand identity and product-card refinements */
+.brand-mark{width:178px;min-width:150px;height:auto;aspect-ratio:1.38;border:0;border-radius:0;background:none;transform:none;padding:0;display:flex;justify-content:center}
+.brand-mark img{display:block;width:100%;height:auto;max-height:112px;object-fit:contain}
+.hero{min-height:500px}
+.hero-copy{width:48%;padding:34px 2% 38px 6%;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.hero-logo{display:block;width:min(100%,390px);height:auto;max-height:300px;object-fit:contain;margin:0 auto 6px}
+.hero-copy .eyebrow{margin-top:0}
+.hero-copy .tagline{margin:12px 0 18px}
+.hero h1,.hero-crown,.tiny-heart{display:none}
+.brand-list{gap:clamp(18px,3.8vw,48px)}
+.brand-list .avon{font-size:38px;letter-spacing:5px;font-weight:700}
+.brand-list .justine{font-family:'Great Vibes',cursive;font-style:normal;font-size:49px;font-weight:400;line-height:1}
+.brand-list .shezen{font-family:Arial,sans-serif;font-size:31px;font-weight:400;letter-spacing:3px}
+.brand-list .avroy{font-family:'Great Vibes',cursive;font-style:normal;font-size:40px;font-weight:400;line-height:1}
+.collections-intro{max-width:760px;margin:-2px auto 20px;text-align:center;color:#f4d8e4;font-size:15px;line-height:1.6}
+.collection-grid{gap:16px}
+.collection-card{display:block;height:auto;min-height:0;aspect-ratio: .86 / 1;background:#140810;border:1px solid #e879a7;border-radius:18px;box-shadow:0 0 16px #f2358640;overflow:hidden;position:relative;text-decoration:none}
+.collection-card:before{display:none}
+.product-mosaic{height:100%;width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;background:#f8f1f4;padding:7px 7px 54px}
+.product-mosaic img{width:100%;height:100%;min-width:0;object-fit:contain;background:#fff;border-radius:5px;display:block}
+.collection-card>span{position:absolute;left:7%;bottom:9px;width:86%;border-radius:30px;background:linear-gradient(100deg,#ffe0eb,#f5a5c4);color:#210817;text-align:center;padding:10px 12px;font-size:16px;font-weight:600;box-shadow:0 3px 10px #16030d55}
+.collection-card>span b{float:right;font-size:22px;line-height:18px}
+.collection-card:hover .product-mosaic img{transform:scale(1.025)}
+.product-mosaic img{transition:transform .25s}
+.avon-image-note{max-width:940px;margin:18px auto 0;padding:12px 16px;border:1px solid #6b2947;border-radius:12px;color:#e8cbd8;font-size:12px;line-height:1.6;text-align:center;background:#160812}
+.avon-image-note strong{color:#ff78ad;letter-spacing:2px}
+.footer-logo{display:flex;width:150px;align-items:center;justify-content:center;white-space:normal}
+.footer-logo img{width:100%;height:auto;max-height:100px;object-fit:contain;display:block}
+.site-footer{gap:16px}
+@media(max-width:900px){
+ .brand-mark{width:150px;min-width:130px;max-height:95px}
+ .brand-mark img{max-height:95px}
+ .hero{min-height:450px}
+ .hero-copy{width:48%;padding-left:3%}
+ .hero-logo{width:min(100%,330px);max-height:250px}
+ .brand-list{gap:20px}
+ .brand-list .justine{font-size:42px}
+ .brand-list .shezen{font-size:26px}
+ .brand-list .avroy{font-size:34px}
+ .collection-card{aspect-ratio:.82 / 1}
+ .product-mosaic{padding:6px 6px 48px}
+}
+@media(max-width:650px){
+ .brand-mark{width:124px;min-width:112px;max-height:76px}
+ .brand-mark img{max-height:76px}
+ .hero{min-height:510px;align-items:flex-start}
+ .hero-copy{width:100%;padding:28px 16px 24px;background:linear-gradient(180deg,rgba(5,2,5,.16),rgba(5,2,5,.55));}
+ .hero-logo{width:min(74vw,285px);max-height:220px;margin-bottom:2px}
+ .hero-copy .eyebrow{font-size:11px;letter-spacing:1.5px}
+ .hero-copy .tagline{font-size:32px;margin:8px 0 14px}
+ .brand-list{gap:11px 14px;flex-wrap:wrap}
+ .brand-list i{height:28px}
+ .brand-list .avon{font-size:25px;letter-spacing:2px}
+ .brand-list .justine{font-size:32px}
+ .brand-list .shezen{font-size:19px;letter-spacing:1.5px}
+ .brand-list .avroy{font-size:27px}
+ .collections-intro{font-size:13px;margin:0 auto 14px}
+ .collection-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .collection-card{aspect-ratio:.82 / 1;border-radius:13px}
+ .product-mosaic{padding:5px 5px 43px;gap:2px}
+ .collection-card>span{font-size:13px;bottom:7px;padding:8px 9px}
+ .collection-card>span b{font-size:19px}
+ .avon-image-note{font-size:11px;padding:10px 12px}
+ .footer-logo{width:118px}
+ .footer-logo img{max-height:78px}
+}
