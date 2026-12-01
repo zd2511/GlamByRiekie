@@ -72,3 +72,13 @@
  .footer-logo{width:118px}
  .footer-logo img{max-height:78px}
 }
+
+
+/* Logo visibility and sizing fix */
+.brand-mark{display:flex!important;flex:0 0 auto;width:164px;min-width:0;height:auto;aspect-ratio:auto;align-items:center;justify-content:center;overflow:visible}
+.brand-mark img{display:block!important;visibility:visible!important;opacity:1!important;width:100%;height:auto;max-width:164px;max-height:116px;object-fit:contain}
+.hero-logo{display:block!important;visibility:visible!important;opacity:1!important;width:min(100%,340px);height:auto;max-height:255px;object-fit:contain}
+.footer-logo{display:flex!important;flex:0 0 auto;width:132px;min-width:0;align-items:center;justify-content:center}
+.footer-logo img{display:block!important;visibility:visible!important;opacity:1!important;width:100%;height:auto;max-height:88px;object-fit:contain}
+@media(max-width:900px){.brand-mark{width:138px}.brand-mark img{max-width:138px;max-height:96px}.hero-logo{width:min(100%,300px);max-height:225px}}
+@media(max-width:650px){.brand-mark{width:112px}.brand-mark img{max-width:112px;max-height:74px}.hero-logo{width:min(74vw,260px);max-height:195px}.footer-logo{width:112px}.footer-logo img{max-height:74px}}
