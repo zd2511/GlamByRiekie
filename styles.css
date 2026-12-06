@@ -395,3 +395,14 @@ main,.footer,.copyright{position:relative;z-index:1}
  .footer nav{flex-wrap:wrap;justify-content:center}
 }
 @media(prefers-reduced-motion:reduce){.contact-panel{animation:none}.brochure-card,.brochure-card img,.button-dark,.button-email{transition:none}}
+
+
+/* Official supplied brand artwork */
+.brand-image-link{display:flex;align-items:center;justify-content:center;min-width:0}
+.brand-logo-img{display:block;object-fit:contain;max-width:100%;height:auto}
+.shzen-logo{width:154px;max-height:58px}
+.avroy-logo{width:190px;max-height:58px}
+.nav-whatsapp{display:inline-flex;align-items:center;justify-content:center;gap:9px}
+.nav-whatsapp-icon{width:23px;height:23px;fill:#ff78ae;flex:none}
+@media(max-width:720px){.shzen-logo{width:118px;max-height:42px}.avroy-logo{width:145px;max-height:42px}.nav-whatsapp-icon{width:21px;height:21px}}
+@media(max-width:390px){.shzen-logo{width:100px;max-height:36px}.avroy-logo{width:120px;max-height:36px}}
