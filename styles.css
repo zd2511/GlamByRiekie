@@ -406,3 +406,43 @@ main,.footer,.copyright{position:relative;z-index:1}
 .nav-whatsapp-icon{width:23px;height:23px;fill:#ff78ae;flex:none}
 @media(max-width:720px){.shzen-logo{width:118px;max-height:42px}.avroy-logo{width:145px;max-height:42px}.nav-whatsapp-icon{width:21px;height:21px}}
 @media(max-width:390px){.shzen-logo{width:100px;max-height:36px}.avroy-logo{width:120px;max-height:36px}}
+
+/* Glamour brochure area: blush-pink satin with a soft animated glitter finish. */
+.brochure-section{
+  isolation:isolate;
+  overflow:hidden;
+  background:
+    radial-gradient(ellipse at 14% 8%,rgba(255,255,255,.72),transparent 34%),
+    radial-gradient(ellipse at 88% 82%,rgba(255,255,255,.38),transparent 36%),
+    linear-gradient(135deg,#f6bfd3 0%,#e98eb4 42%,#f4b6ce 72%,#f9d7e4 100%);
+  border-top:1px solid #f9e5ed;
+  border-bottom:1px solid #d76c98;
+}
+.brochure-section:before{
+  content:"";
+  position:absolute;inset:0;pointer-events:none;z-index:0;opacity:.48;
+  background-image:
+    radial-gradient(circle,rgba(255,255,255,.98) 0 1px,transparent 1.8px),
+    radial-gradient(circle,rgba(255,255,255,.78) 0 1.3px,transparent 2px),
+    radial-gradient(circle,rgba(145,35,82,.24) 0 .8px,transparent 1.7px);
+  background-size:53px 57px,91px 83px,37px 43px;
+  background-position:0 0,21px 29px,12px 17px;
+  animation:glam-glitter-drift 24s linear infinite;
+}
+.brochure-section:after{
+  content:"✧     ·        ✦          ·      ✧       ·       ✦";
+  position:absolute;inset:0;pointer-events:none;z-index:0;
+  color:rgba(255,255,255,.82);font-size:clamp(17px,2vw,27px);letter-spacing:clamp(15px,4vw,62px);
+  line-height:3.7;white-space:pre-wrap;overflow:hidden;text-shadow:0 0 9px #fff,0 0 18px #fff8;
+  opacity:.42;animation:glam-glitter-twinkle 4.5s ease-in-out infinite alternate;
+}
+.brochure-section>*{position:relative;z-index:1}
+.brochure-section .section-title h2{color:#42152b;text-shadow:0 1px 0 #fff8}
+.brochure-section .section-title i{background:linear-gradient(90deg,transparent,#8d3158)}
+.brochure-section .section-title i:last-child{background:linear-gradient(90deg,#8d3158,transparent)}
+.brochure-section .section-subtitle{color:#54243a}
+.brochure-section .brochure-card{box-shadow:0 14px 34px rgba(91,20,53,.24),inset 0 0 0 1px #ffffff18}
+.brochure-section .brochure-card:hover{box-shadow:0 19px 42px rgba(91,20,53,.32),0 0 24px rgba(255,255,255,.55)}
+@keyframes glam-glitter-drift{from{background-position:0 0,21px 29px,12px 17px}to{background-position:106px 114px,-70px 112px,86px -69px}}
+@keyframes glam-glitter-twinkle{0%{opacity:.2;transform:translateY(0)}50%{opacity:.52}100%{opacity:.3;transform:translateY(-8px)}}
+@media(prefers-reduced-motion:reduce){.brochure-section:before,.brochure-section:after{animation:none}}
