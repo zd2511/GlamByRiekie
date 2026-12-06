@@ -3,11 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080308">
+  <meta name="theme-color" content="#f4b6ce">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://glambyriekie.co.za/">
   <meta name="description" content="Glam by Riekie — discover beauty, skincare and fragrance from Avon, Justine, SH'ZEN and Avroy Shlain. Browse brochures and enquire directly on WhatsApp.">
-  <meta property="og:title" content="Glam by Riekie | Look Beautiful. Feel Amazing.">
+  <meta property="og:type" content="website">\n  <meta property="og:url" content="https://glambyriekie.co.za/">\n  <meta property="og:site_name" content="Glam by Riekie">\n  <meta property="og:title" content="Glam by Riekie | Look Beautiful. Feel Amazing.">
   <meta property="og:description" content="Beauty • Skincare • Fragrance. Browse the latest brochures and find your next favourite.">
-  <meta property="og:image" content="assets/glam-hero-image.jpg">
+  <meta property="og:image" content="https://glambyriekie.co.za/assets/glam-hero-image.jpg">
+  <meta property="og:image:alt" content="Glam by Riekie beauty and fragrance collection">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Glam by Riekie | Beauty, Skincare & Fragrance">
+  <meta name="twitter:description" content="Explore Avon, Justine, SH'ZEN and Avroy Shlain brochures and enquire with Riekie on WhatsApp.">
+  <meta name="twitter:image" content="https://glambyriekie.co.za/assets/glam-hero-image.jpg">
   <title>Glam by Riekie | Look Beautiful. Feel Amazing.</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="manifest" href="site.webmanifest">
@@ -17,13 +24,27 @@
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
   {
-    "@context":"https://schema.org",
-    "@type":"BeautyStore",
-    "name":"Glam by Riekie",
-    "description":"Beauty, skincare and fragrance from Avon, Justine, SH'ZEN and Avroy Shlain.",
-    "telephone":"+27730546775",
-    "email":"info@glambyriekie.co.za",
-    "areaServed":"South Africa"
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://glambyriekie.co.za/#organization",
+        "name": "Glam by Riekie",
+        "url": "https://glambyriekie.co.za/",
+        "logo": "https://glambyriekie.co.za/assets/glam-by-riekie-transparent-logo.png",
+        "email": "info@glambyriekie.co.za",
+        "telephone": "+27 73 054 6775",
+        "description": "Beauty, skincare and fragrance brochures and product enquiries for Avon, Justine, SH'ZEN and Avroy Shlain in South Africa."
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://glambyriekie.co.za/#website",
+        "url": "https://glambyriekie.co.za/",
+        "name": "Glam by Riekie",
+        "publisher": {"@id": "https://glambyriekie.co.za/#organization"},
+        "inLanguage": "en-ZA"
+      }
+    ]
   }
   </script>
 </head>
@@ -144,7 +165,7 @@
         <article class="brochure-card" data-brand="SH'ZEN">
           <div class="brochure-visual shzen-visual">
             <span class="brochure-ribbon">DECEMBER 2026</span>
-            <div class="cover-art cover-shzen-art"><span class="cover-mini">SH'ZEN</span><strong>PURE<br>INDUL-<br>GENCE</strong><small>FACE • BODY • WELLNESS</small></div>
+            <img class="brochure-cover-image branded-brochure-cover" src="assets/shzen-brochure-cover.jpg" alt="SH'ZEN branded brochure cover artwork">
             <span class="cover-sparkle">✧</span>
           </div>
           <div class="brochure-details">
@@ -152,7 +173,7 @@
             <h3>December Special Brochure</h3>
             <p>Browse the official December special brochure and seasonal product offers.</p>
             <div class="brochure-actions">
-              <button class="button-pink small open-brochure" data-url="https://online.fliphtml5.com/wcxbi/rthp/" data-title="SH'ZEN — December Special Brochure">↗ Flip Through</button>
+              <a class="button-pink small" href="https://online.fliphtml5.com/wcxbi/rthp/" target="_blank" rel="noopener">↗ View online brochure</a>
               <a class="download-action" href="https://online.fliphtml5.com/wcxbi/rthp/" target="_blank" rel="noopener">↧ Open / Save</a>
             </div>
             <div class="product-enquiry">
@@ -165,7 +186,7 @@
         <article class="brochure-card" data-brand="Avroy Shlain">
           <div class="brochure-visual avroy-visual">
             <span class="brochure-ribbon">LATEST AVAILABLE</span>
-            <div class="cover-art cover-avroy-art"><span class="cover-mini">Avroy Shlain</span><strong>BEAUTY<br>IN EVERY<br>MOMENT</strong><small>FRAGRANCE • BEAUTY • CARE</small></div>
+            <img class="brochure-cover-image branded-brochure-cover" src="assets/avroy-shlain-brochure-cover.jpg" alt="Avroy Shlain branded brochure cover artwork">
             <span class="cover-sparkle">✦</span>
           </div>
           <div class="brochure-details">
@@ -173,8 +194,8 @@
             <h3>Latest Brochure & Gift Guide</h3>
             <p>The official page currently lists the November 2026 brochure and 2026 Gift Guide. The December edition wasn't listed yet.</p>
             <div class="brochure-actions">
-              <button class="button-pink small open-brochure" data-url="https://streaming.avroyshlain.co.za/campaigns/nov-26/stat.php?aid=1402&d=0" data-title="Avroy Shlain — November 2026 Brochure">↗ View Brochures</button>
-              <a class="download-action" href="https://streaming.avroyshlain.co.za/campaigns/nov-26/stat.php?aid=1402&d=1" target="_blank" rel="noopener">↧ Download brochure</a><a class="download-action" href="https://streaming.avroyshlain.co.za/campaigns/nov-26/stat.php?aid=1371&d=1" target="_blank" rel="noopener">Gift guide</a>
+              <a class="button-pink small" href="https://streaming.avroyshlain.co.za/campaigns/nov-26/stat.php?aid=1402&d=0" target="_blank" rel="noopener">↗ View online brochure</a>
+              <a class="download-action" href="https://streaming.avroyshlain.co.za/campaigns/nov-26/stat.php?aid=1402&d=1" target="_blank" rel="noopener">↗ Open online brochure</a><a class="download-action" href="https://streaming.avroyshlain.co.za/campaigns/nov-26/stat.php?aid=1371&d=1" target="_blank" rel="noopener">Gift guide</a>
             </div>
             <div class="product-enquiry">
               <label for="avroy-product">Enquire about a product</label>

@@ -446,3 +446,73 @@ main,.footer,.copyright{position:relative;z-index:1}
 @keyframes glam-glitter-drift{from{background-position:0 0,21px 29px,12px 17px}to{background-position:106px 114px,-70px 112px,86px -69px}}
 @keyframes glam-glitter-twinkle{0%{opacity:.2;transform:translateY(0)}50%{opacity:.52}100%{opacity:.3;transform:translateY(-8px)}}
 @media(prefers-reduced-motion:reduce){.brochure-section:before,.brochure-section:after{animation:none}}
+
+
+/* Transparent, borderless brochure presentation */
+.brochure-section .brochure-card{
+  background:transparent;
+  border:0;
+  border-radius:0;
+  box-shadow:none;
+  overflow:visible;
+}
+.brochure-section .brochure-card:hover{
+  box-shadow:none;
+  transform:translateY(-3px);
+}
+.brochure-section .brochure-details{
+  background:transparent;
+  color:#42152b;
+}
+.brochure-section .brochure-details h3{
+  color:#351126;
+  text-shadow:0 1px 0 rgba(255,255,255,.45);
+}
+.brochure-section .brochure-details>p{
+  color:#54243a;
+  font-size:13px;
+  line-height:1.8;
+}
+.brochure-section .brand-label{color:#7b2149}
+.brochure-section .edition.current{
+  background:rgba(255,255,255,.7);
+  color:#55213a;
+  border:1px solid rgba(123,33,73,.18);
+}
+.brochure-section .edition.latest{
+  background:rgba(255,255,255,.72);
+  color:#65451e;
+  border:1px solid rgba(101,69,30,.18);
+}
+.brochure-section .product-enquiry{
+  border-top:1px solid rgba(84,36,58,.28);
+}
+.brochure-section .product-enquiry label{color:#42152b;font-size:11px}
+.brochure-section .enquiry-row input{
+  background:rgba(255,255,255,.78);
+  color:#321326;
+  border:1px solid rgba(84,36,58,.42);
+  font-size:12px;
+}
+.brochure-section .enquiry-row input::placeholder{color:#79576a}
+.brochure-section .enquire-button{
+  background:#42152b;
+  color:#fff4f8;
+  border-color:#42152b;
+  font-size:11px;
+}
+.brochure-section .download-action{color:#65213f;font-size:11px}
+.brochure-section .brochure-visual{
+  background:transparent;
+  box-shadow:none;
+}
+.brochure-section .brochure-visual:before{display:none}
+.brochure-section .branded-brochure-cover{
+  object-fit:contain;
+  background:transparent;
+  padding:0;
+}
+@media(max-width:720px){
+  .brochure-section .brochure-card{border:0;box-shadow:none}
+  .brochure-section .brochure-details{padding-left:8px;padding-right:8px}
+}

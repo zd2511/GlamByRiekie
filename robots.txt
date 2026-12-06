@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://glambyriekie.co.za/sitemap.xml
