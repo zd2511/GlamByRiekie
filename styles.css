@@ -331,3 +331,67 @@ body.modal-open{overflow:hidden}.enquiry-row input.needs-value{border-color:#ff6
   .enquire-button{font-size:9px;padding:0 9px}
 }
 @media(max-width:390px){.brochure-card{grid-template-columns:1fr}.brochure-visual{min-height:215px}.brochure-details{padding:12px 14px 15px}}
+
+
+/* December refinement — soft rose, hearts & crowns */
+.sparkle-layer{opacity:.16;background:none;mask-image:none}
+.sparkle-layer:before{content:"♡       ♛          ♡             ♛       ♡";position:absolute;inset:0;display:block;color:#ff9fc6;font-family:Georgia,serif;font-size:24px;line-height:105px;letter-spacing:18px;white-space:normal;word-spacing:28px;opacity:.6;background:transparent}
+body:before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.075;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='170' height='150' viewBox='0 0 170 150'%3E%3Ctext x='15' y='38' font-size='23' fill='%23ff9fc6'%3E%E2%99%A1%3C/text%3E%3Ctext x='100' y='105' font-size='24' fill='%23ff9fc6'%3E%E2%99%9B%3C/text%3E%3C/svg%3E")}
+main,.footer,.copyright{position:relative;z-index:1}
+.hero{isolation:isolate}
+.hero-backdrop{background:linear-gradient(90deg,#050205 0%,#080308df 34%,#08030866 66%,#08030855 100%)}
+.hero-image-frame{border-radius:0;overflow:visible}
+.hero-image-frame:before,.hero-image-frame:after{display:none}
+.hero-image-frame img{border:0;border-radius:0;box-shadow:none;object-fit:contain;filter:drop-shadow(0 18px 32px #0008);mask-image:radial-gradient(ellipse 72% 72% at 50% 50%,#000 55%,transparent 100%);-webkit-mask-image:radial-gradient(ellipse 72% 72% at 50% 50%,#000 55%,transparent 100%)}
+.hero-image-glow{opacity:.18;filter:blur(100px)}
+.hero-float{backdrop-filter:blur(12px)}
+.brochure-section{background:linear-gradient(180deg,#100710f5,#080308f5)}
+.brochure-grid{grid-template-columns:1fr;max-width:1080px;gap:30px}
+.brochure-card{display:flex;flex-direction:column;min-height:0;border-radius:22px;background:linear-gradient(145deg,#24101d,#0b060a);overflow:hidden}
+.brochure-visual{width:100%;height:clamp(430px,58vw,740px);min-height:0;margin:0;border-radius:0;box-shadow:none;background-color:#160a12}
+.brochure-visual:before{opacity:.35}
+.brochure-cover-image{width:100%;height:100%;object-fit:contain;object-position:center;background:linear-gradient(135deg,#2b1020,#120810);display:block;padding:0}
+.brochure-ribbon{top:22px;left:auto;right:22px;width:max-content;padding:9px 15px;border:1px solid #ffd1e3;border-radius:30px;background:#160710b8;font-size:9px;z-index:2}
+.brochure-details{padding:27px clamp(22px,4vw,48px) 30px}
+.brochure-details h3{font-size:clamp(25px,3vw,34px);margin:9px 0}
+.brochure-details>p{font-size:12px;max-width:680px}
+.brochure-actions{margin-top:15px}
+.brochure-card:hover{transform:translateY(-4px)}
+.brochure-card .brochure-visual img{transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.brochure-card:hover .brochure-visual img{transform:scale(1.025)}
+.contact-panel:before{background-image:none;content:"♡     ♛       ♡       ♛";font-family:Georgia,serif;font-size:38px;letter-spacing:35px;color:#d52f7d;opacity:.14;line-height:100px}
+.contact-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.button-dark{transition:transform .25s,box-shadow .25s}
+.button-dark:hover,.button-email:hover{transform:translateY(-3px);box-shadow:0 10px 24px #5b123a66}
+.wa-mark{font-size:17px;color:#ff9bc2}
+.button-email{display:inline-flex;align-items:center;gap:8px;padding:11px 17px;border-radius:30px;border:1px solid #8d3159;color:#581735;font-size:11px;font-weight:700;transition:.25s}
+.contact-details a{transition:transform .25s,color .25s}
+.contact-details a:hover{transform:translateY(-2px);color:#ffd4e5}
+.whatsapp-icon{width:25px;height:25px;fill:#ff78ae;flex:none}
+.contact-details a:last-of-type{color:#ff91bb}
+.footer nav a:hover{color:#ff8fbd}
+@keyframes softRise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.contact-panel{animation:softRise .8s both}
+@media(max-width:720px){
+ .hero-art{width:min(100%,470px)}
+ .hero-image-frame img{mask-image:radial-gradient(ellipse 78% 78% at 50% 50%,#000 58%,transparent 100%);-webkit-mask-image:radial-gradient(ellipse 78% 78% at 50% 50%,#000 58%,transparent 100%)}
+ .brochure-grid{grid-template-columns:1fr;gap:22px}
+ .brochure-visual{height:clamp(390px,112vw,570px);min-height:0;margin:0}
+ .brochure-details{padding:22px 18px 24px}
+ .brochure-details h3{font-size:25px}
+ .brochure-details>p{font-size:11px}
+ .contact-panel{grid-template-columns:1fr;gap:20px;padding:28px 22px}
+ .contact-intro{text-align:center}
+ .contact-intro h2{max-width:100%;font-size:14px}
+ .contact-actions{justify-content:center}
+ .contact-benefits{border:0;border-top:1px solid #7e3555;border-bottom:1px solid #7e3555;padding:12px 5px}
+ .contact-benefits p{justify-content:center}
+ .contact-quote{text-align:center;font-size:32px}
+ .contact-quote b{margin:7px auto 0}
+ .contact-details{flex-direction:column;gap:15px;padding:24px 8px}
+ .contact-separator{display:none}
+ .contact-details a{font-size:16px}
+ .footer{flex-direction:column;text-align:center;padding:22px 15px;gap:12px}
+ .footer nav{flex-wrap:wrap;justify-content:center}
+}
+@media(prefers-reduced-motion:reduce){.contact-panel{animation:none}.brochure-card,.brochure-card img,.button-dark,.button-email{transition:none}}
