@@ -1,0 +1,16 @@
+GLAM BY RIEKIE — WEBSITE REDESIGN V3
+
+Open index.html in a browser to preview locally. The site remains static-hosting friendly and can be deployed to GitHub Pages or the existing domain.
+
+LOGO
+- assets/glam-by-riekie-header-transparent.png: crop of the supplied Glam by Riekie script wordmark for the glass navigation.
+- assets/glam-by-riekie-full-transparent.png: complete supplied logo artwork for the footer.
+
+PRODUCT PHOTOGRAPHY
+The featured product photos are loaded from the product/campaign image hosts of the respective brands, with local brochure-cover fallbacks if an external image becomes unavailable:
+- Avon Anew Reversalist: https://my.avon.co.za/mediamarket-za-jt/21804/prod_anew_reversalist_c7_1_unq_2f900ea5674c490a960d72adbbc16bfc.jpg
+- SH'ZEN PhytoExquisites Discovery Collection: https://assets.3.commercebuild.com/73d61e4b20c270f036cbf17f69985057/contents/FLAAA356/thumbnail/big_Phytos11.png
+- Justine A-Firm skincare collection: https://my.justine.co.za/mediamarket-za-jt/19951/skincare_unq_0ed6d20c03d448e4a8ec9d8f91ec5d76.jpg
+- Avroy Shlain Pure Lemon & Glycerine: https://streaming.avroyshlain.co.za/assets/storage/1108.jpg
+
+The website does not publish product prices or stock claims. Customers are directed to Riekie for current availability and ordering.
